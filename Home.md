@@ -1,1 +1,0 @@
-Welcome to the hobby-electronics-inventory wiki!
